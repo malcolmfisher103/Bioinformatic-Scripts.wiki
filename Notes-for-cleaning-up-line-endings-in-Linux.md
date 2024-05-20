@@ -1,8 +1,4 @@
-Welcome to the Bioinformatic-Scripts wiki!
-
-This page is for documentation on the various scripts and notebooks in this repositroy and also some general coding information.
-
-Yes, you can convert Windows line endings (CRLF) to Unix line endings (LF) directly from the Linux command line using tools like dos2unix, sed, awk, or tr. Here are a few methods:
+You can convert Windows line endings (CRLF) to Unix line endings (LF) directly from the Linux command line using tools like dos2unix, sed, awk, or tr. Here are a few methods:
 
 Using dos2unix: If it’s not already installed, you can install it with sudo apt-get install dos2unix. Then you can convert a file with dos2unix filename.
 Using sed: You can use the stream editor for filtering and transforming text, sed, to remove the carriage return characters.
